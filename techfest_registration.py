@@ -21,3 +21,11 @@ except ValueError:
 if num_participants <= 0:
     print("Invalid number of participants.")
     exit()
+
+tracks = {p['track'] for p in participants}
+
+if len(tracks) < 2:
+    print("\nNot enough variety in tracks.")
+else:
+    print("\nTracks offered in this event:")
+    print(", ".join(tracks))
